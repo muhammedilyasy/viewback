@@ -1,0 +1,17 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:var(--w);height:var(--h);overflow:hidden}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;color:#E7E9EA;
+  background:radial-gradient(1200px 600px at 85% 20%,rgba(29,155,240,.28),transparent 60%),linear-gradient(160deg,#0A0F1A 0%,#05070C 100%);
+  -webkit-font-smoothing:antialiased}
+.brand{display:flex;align-items:center;gap:14px;font-weight:700;font-size:26px;letter-spacing:-.3px;color:#fff}
+.brand img{width:48px;height:48px}
+h1{font-size:54px;line-height:1.05;letter-spacing:-1.6px;font-weight:800;color:#fff}
+h1 em{font-style:normal;color:#1D9BF0}
+p.sub{font-size:21px;line-height:1.45;color:#8B98A5;max-width:440px}
+.card{position:relative;border-radius:18px;overflow:hidden;border:1px solid #2F3336;background:#000;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.03)}
+.crop{position:relative;overflow:hidden}
+.crop img{position:absolute;transform-origin:0 0}
+.ring{position:absolute;border:3px solid #1D9BF0;border-radius:999px;box-shadow:0 0 0 6px rgba(29,155,240,.25),0 0 30px rgba(29,155,240,.6)}
+.tag{position:absolute;background:#1D9BF0;color:#fff;font-weight:700;font-size:16px;padding:7px 14px;border-radius:999px;white-space:nowrap}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{border:1px solid #2F3336;border-radius:999px;padding:8px 14px;font-size:15px;color:#C9D1D9;background:rgba(255,255,255,.03)}
