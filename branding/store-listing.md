@@ -11,7 +11,7 @@ dist/viewback-1.0.0.zip (also attached to the GitHub release v1.0.0)
 **Summary (from manifest, ≤132 chars):**
 Brings post view counts back to your X feed, in the same spot they used to be. No extra requests, no data collected.
 
-**Category:** Social & Communication (fallback: Tools)
+**Category:** Social Networking
 
 **Language:** English
 

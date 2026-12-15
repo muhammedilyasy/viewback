@@ -53,7 +53,7 @@ This also works in Edge, Brave, Arc and other Chromium browsers.
 
 ### Chrome Web Store
 
-Coming soon.
+Submission pending. Item ID: `gfakhhnkjgdekjmcckmgcieagaoemidg`. The link will be added once it’s live.
 
 ## Privacy
 
